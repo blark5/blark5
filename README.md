@@ -27,4 +27,4 @@ grouped cross-validation, size and timing tables.
 
 **Stack:** Java (concurrency, JUnit 5, Mockito, LibGDX) · Python (NumPy, pandas, scikit-learn) · C · Git
 
-[LinkedIn](https://www.linkedin.com/in/sviatoslav-dekhtiar-7154913b5/)
+[LinkedIn](https://www.linkedin.com/in/sviatoslav-dekhtiar/)
